@@ -1,0 +1,46 @@
+/* Global styles */
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Teal theme */
+.text-teal {
+  color: #1ba39c;
+}
+
+.bg-teal {
+  background-color: #1ba39c;
+}
+
+.btn-teal {
+  background-color: #1ba39c;
+  border-color: #1ba39c;
+  color: #ffffff;
+}
+
+.btn-teal:hover {
+  background-color: #148079;
+  border-color: #148079;
+  color: #ffffff;
+}
+
+.btn-outline-teal {
+  color: #1ba39c;
+  border-color: #1ba39c;
+}
+
+.btn-outline-teal:hover {
+  background-color: #1ba39c;
+  color: #ffffff;
+}
+
+/* Table header accent */
+.table-teal thead th {
+  background-color: #1ba39c;
+  color: #ffffff;
+}
+
+/* Optional subtle border highlight */
+.border-teal {
+  border: 2px solid #1ba39c !important;
+}
